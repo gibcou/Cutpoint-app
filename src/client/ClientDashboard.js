@@ -1,6 +1,6 @@
 import React from 'react';
 import { C } from '../data';
-import { Card, Metric, PageHeader, SectionHead } from '../components';
+import { Card, Metric, SectionHead } from '../components';
 
 export default function ClientDashboard({ setScreen }) {
   return (

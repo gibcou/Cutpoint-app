@@ -1,6 +1,6 @@
 import React from 'react';
 import { C } from '../data';
-import { BackBtn, Card, Metric, PageHeader, ProgressBar } from '../components';
+import { BackBtn, Card, Metric, ProgressBar } from '../components';
 
 export default function EmployeeClientPortal({ client, setScreen }) {
   return (
